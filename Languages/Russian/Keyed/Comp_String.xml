@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_ReplaceCurrentWeapon_Replace>Заменить оружие на борту</AerocraftForkwork_ReplaceCurrentWeapon_Replace>
+  <AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>— установлено</AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Label>Заменить оружие</AerocraftForkwork_SelectPawnAndLetItReplace_Label>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Desc>Выберите вооружённого бойца своей фракции, чтобы установить его оружие на летательный аппарат.</AerocraftForkwork_SelectPawnAndLetItReplace_Desc>
+  <AerocraftForkwork_LoadShell_For>Борт</AerocraftForkwork_LoadShell_For>
+  <AerocraftForkwork_LoadShell>— загрузить снаряд</AerocraftForkwork_LoadShell>
+  <AerocraftForkwork_NeedShell>Нужен снаряд любого типа. Щёлкните правой кнопкой мыши по аппарату, чтобы загрузить снаряд.</AerocraftForkwork_NeedShell>
+  <AerocraftForkwork_NoFlying>Аппарат на земле</AerocraftForkwork_NoFlying>
+  <AerocraftForkwork_ShellEmpty>не заряжено</AerocraftForkwork_ShellEmpty>
+  <AerocraftForkwork_InnerPawnNum>Людей на борту</AerocraftForkwork_InnerPawnNum>
+  <AerocraftForkwork_MaxInnerPawn>На борту нет свободных мест</AerocraftForkwork_MaxInnerPawn>
+  <AerocraftForkwork_EnterAerocraft>Подняться на борт</AerocraftForkwork_EnterAerocraft>
+  <AerocraftForkwork_CannotEnter>Нельзя подняться на борт</AerocraftForkwork_CannotEnter>
+  <AerocraftForkwork_AerocraftIsNotStatic>находится в движении</AerocraftForkwork_AerocraftIsNotStatic>
+  <AerocraftForkwork_NeedPawnToControl>Для управления нужны поселенцы на борту.</AerocraftForkwork_NeedPawnToControl>
+  <AerocraftForkwork_NeedPawnToControl_PawnNum>Требуется</AerocraftForkwork_NeedPawnToControl_PawnNum>
+  <AerocraftForkwork_ChoseWorldTargetError>Aerocraft Forkwork: выберите допустимую цель.</AerocraftForkwork_ChoseWorldTargetError>
+  <AerocraftForkwork_OutOfRange>Вне дальности полёта</AerocraftForkwork_OutOfRange>
+  <AerocraftForkwork_TargetNotValid>Недопустимая цель</AerocraftForkwork_TargetNotValid>
+  <AerocraftForkwork_NoBack>Топлива на обратный путь не хватит.</AerocraftForkwork_NoBack>
+  <AerocraftForkwork_FuelSurplus>Остаток топлива</AerocraftForkwork_FuelSurplus>
+  <AerocraftForkwork_AddWeapon>— установлено оружие</AerocraftForkwork_AddWeapon>
+  <AerocraftForkwork_NoAerocraftInPosition>В этой клетке нет летательного аппарата.</AerocraftForkwork_NoAerocraftInPosition>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MYDE_AF_UniversalWeapon_BaseGun.label>лёгкий пулемёт</MYDE_AF_UniversalWeapon_BaseGun.label>
+  <MYDE_AF_UniversalWeapon_BaseGun.description>Штатное вооружение летательного аппарата. По характеристикам сопоставимо с небольшой автоматической турелью.</MYDE_AF_UniversalWeapon_BaseGun.description>
+
+  <MYDE_AF_AddableWeapon_MiniGun.label>модуль вооружения: миниган</MYDE_AF_AddableWeapon_MiniGun.label>
+  <MYDE_AF_AddableWeapon_MiniGun.description>Устанавливает миниган на летательный аппарат.</MYDE_AF_AddableWeapon_MiniGun.description>
+
+  <MYDE_AF_UniversalWeapon_MiniGun.label>миниган</MYDE_AF_UniversalWeapon_MiniGun.label>
+  <MYDE_AF_UniversalWeapon_MiniGun.description>миниган</MYDE_AF_UniversalWeapon_MiniGun.description>
+
+  <MYDE_AF_AddableWeapon_SniperGun.label>модуль вооружения: снайперская винтовка</MYDE_AF_AddableWeapon_SniperGun.label>
+  <MYDE_AF_AddableWeapon_SniperGun.description>Устанавливает снайперскую винтовку на летательный аппарат.</MYDE_AF_AddableWeapon_SniperGun.description>
+
+  <MYDE_AF_UniversalWeapon_SniperGun.label>снайперская винтовка</MYDE_AF_UniversalWeapon_SniperGun.label>
+  <MYDE_AF_UniversalWeapon_SniperGun.description>снайперская винтовка</MYDE_AF_UniversalWeapon_SniperGun.description>
+
+  <MYDE_AF_AddableWeapon_GrenadeGun.label>модуль вооружения: гранатомёт</MYDE_AF_AddableWeapon_GrenadeGun.label>
+  <MYDE_AF_AddableWeapon_GrenadeGun.description>Устанавливает гранатомёт на летательный аппарат.</MYDE_AF_AddableWeapon_GrenadeGun.description>
+
+  <MYDE_AF_UniversalWeapon_GrenadeGun.label>гранатомёт</MYDE_AF_UniversalWeapon_GrenadeGun.label>
+  <MYDE_AF_UniversalWeapon_GrenadeGun.description>гранатомёт</MYDE_AF_UniversalWeapon_GrenadeGun.description>
+
+  <MYDE_AF_UniversalWeapon_GrenadeGun_Projectile.label>граната</MYDE_AF_UniversalWeapon_GrenadeGun_Projectile.label>
+</LanguageData>

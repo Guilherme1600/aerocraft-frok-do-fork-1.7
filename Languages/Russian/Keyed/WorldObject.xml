@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_AerocraftArrived> — пункт назначения достигнут ({0_label}).</AerocraftForkwork_AerocraftArrived>
+  <AerocraftForkwork_CommandAttackSettlement>Атаковать поселение</AerocraftForkwork_CommandAttackSettlement>
+  <AerocraftForkwork_Trade_Leave_Label>Покинуть борт</AerocraftForkwork_Trade_Leave_Label>
+  <AerocraftForkwork_Trade_Leave_Desc>Высадить людей и выгрузить груз, чтобы сформировать караван для торговли и других мирных задач.</AerocraftForkwork_Trade_Leave_Desc>
+  <AerocraftForkwork_Trade_GetOn_Label>Подняться на борт</AerocraftForkwork_Trade_GetOn_Label>
+  <AerocraftForkwork_Trade_GetOn_Desc>Посадить караван на борт.</AerocraftForkwork_Trade_GetOn_Desc>
+  <AerocraftForkwork_TradeError>На борту нет поселенцев.</AerocraftForkwork_TradeError>
+  <AerocraftForkwork_Refuel_Label>Заправить</AerocraftForkwork_Refuel_Label>
+  <AerocraftForkwork_Refuel_Desc>Заправить аппарат подходящим топливом из груза на борту.</AerocraftForkwork_Refuel_Desc>
+  <AerocraftForkwork_Refuel_Message_A>Бак уже полон.</AerocraftForkwork_Refuel_Message_A>
+  <AerocraftForkwork_Refuel_Message_B>На борту нет подходящего топлива.</AerocraftForkwork_Refuel_Message_B>
+  <AerocraftForkwork_TradeError_CannotCarry> — погрузка невозможна.</AerocraftForkwork_TradeError_CannotCarry>
+</LanguageData>

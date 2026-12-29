@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_LabelValue>{0}: {1}</AerocraftForkwork_LabelValue>
+  <AerocraftForkwork_CurrentAndMax>{0} / {1}</AerocraftForkwork_CurrentAndMax>
+  <AerocraftForkwork_CurrentAndMaxCompact>{0}/{1}</AerocraftForkwork_CurrentAndMaxCompact>
+  <AerocraftForkwork_DebugMeasure_Label>Измерить расстояние и угол</AerocraftForkwork_DebugMeasure_Label>
+  <AerocraftForkwork_DebugMeasure_Desc>Выберите цель, чтобы записать в журнал расстояние и угол от летательного аппарата до цели.</AerocraftForkwork_DebugMeasure_Desc>
+  <AerocraftForkwork_DebugMeasure_Range>Расстояние: {0}</AerocraftForkwork_DebugMeasure_Range>
+  <AerocraftForkwork_DebugMeasure_Angle>Угол: {0}</AerocraftForkwork_DebugMeasure_Angle>
+  <AerocraftForkwork_DebugAmmoPrefix>Отладка:</AerocraftForkwork_DebugAmmoPrefix>
+</LanguageData>

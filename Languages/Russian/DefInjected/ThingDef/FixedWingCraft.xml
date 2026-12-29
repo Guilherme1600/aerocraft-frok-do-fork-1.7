@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MYDE_AF_FWCraft_Bombardment.label>«Затмение» FH-203</MYDE_AF_FWCraft_Bombardment.label>
+  <MYDE_AF_FWCraft_Bombardment.description>«Затмение» FH-203 — пилотируемый бомбардировщик укороченного взлёта и посадки. Его артиллерийские снаряды можно выпускать издалека или быстро сбрасывать вблизи цели. Сменное вооружение позволяет использовать аппарат для бомбардировок и дальних перевозок.</MYDE_AF_FWCraft_Bombardment.description>
+  <MYDE_AF_FWCraft_Bombardment.comps.CompRefuelable.outOfFuelMessage>Требуется топливо</MYDE_AF_FWCraft_Bombardment.comps.CompRefuelable.outOfFuelMessage>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>Для взлёта и посадки «Затмение» FH-203 нужен свободный участок длиной более 20 клеток. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_FWCraft_Bombardment.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>Забрать на борт</MYDE_AF_FWCraft_Bombardment.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>Забрать на борт поселенцев в зоне 5 × 5 клеток вокруг аппарата.</MYDE_AF_FWCraft_Bombardment.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanCrossMap.CrossMap_Label>Перелёт</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanCrossMap.CrossMap_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanCrossMap.CrossMap_Description>Выберите объект на карте мира. Для полёта туда и обратно понадобится запас топлива.</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanCrossMap.CrossMap_Description>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.LaunchShell_Label>Выстрелить</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.LaunchShell_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.LaunchShell_Description>Выстрелить заряженным снарядом.</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.LaunchShell_Description>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.DropShell_Label>Сбросить снаряд</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.DropShell_Label>
+  <MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.DropShell_Description>Сбросить заряженный снаряд в выбранную точку поблизости.</MYDE_AF_FWCraft_Bombardment.comps.Comp_CanLoadShell.DropShell_Description>
+
+  <MYDE_AF_Skyfalller_FWCraft_Bombardment_CrossMapThing.label>«Затмение» FH-203 (отбытие)</MYDE_AF_Skyfalller_FWCraft_Bombardment_CrossMapThing.label>
+
+  <MYDE_AF_FWCraft_AerocraftCarrier.label>«Ось» NL-706</MYDE_AF_FWCraft_AerocraftCarrier.label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.description>«Ось» NL-706 — пилотируемый авианосец для развёртывания дронов и управления их боевыми группами. Бортовое оборудование быстро собирает и выпускает дроны. Сменные комплекты вооружения позволяют атаковать несколько целей одновременно и обеспечивать огневую поддержку.</MYDE_AF_FWCraft_AerocraftCarrier.description>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.CompRefuelable.outOfFuelMessage>Требуется топливо</MYDE_AF_FWCraft_AerocraftCarrier.comps.CompRefuelable.outOfFuelMessage>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>Для взлёта и посадки «Ось» NL-706 нужен свободный участок длиной более 30 клеток. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>Забрать на борт</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>Забрать на борт поселенцев в зоне 7 × 7 клеток вокруг аппарата.</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanCrossMap.CrossMap_Label>Перелёт</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanCrossMap.CrossMap_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanCrossMap.CrossMap_Description>Выберите объект на карте мира. Для полёта туда и обратно понадобится запас топлива.</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanCrossMap.CrossMap_Description>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.LaunchShell_Label>Выстрелить</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.LaunchShell_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.LaunchShell_Description>Выстрелить заряженным снарядом.</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.LaunchShell_Description>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.DropShell_Label>Сбросить снаряд</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.DropShell_Label>
+  <MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.DropShell_Description>Сбросить заряженный снаряд в выбранную точку поблизости.</MYDE_AF_FWCraft_AerocraftCarrier.comps.Comp_CanLoadShell.DropShell_Description>
+
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.label>установка для сборки дронов</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.label>
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.description>установка для сборки дронов</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.description>
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.comps.CompRefuelable.outOfFuelMessage>Требуются материалы</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_SpawnDrone.comps.CompRefuelable.outOfFuelMessage>
+
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.label>установка для сборки дронов</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.label>
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.description>установка для сборки дронов</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.description>
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.verbs.0.label>Выпустить дрон</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_Weapon_SpawnDrone.verbs.0.label>
+
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_WeaponGroup.label>комплект вооружения</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_WeaponGroup.label>
+  <MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_WeaponGroup.description>Комплект вооружения. Его можно заменить любым другим оружием.</MYDE_AF_FWCraft_AerocraftCarrier_ExtraWeapon_WeaponGroup.description>
+
+  <MYDE_AF_Skyfalller_FWCraft_AerocraftCarrier_CrossMapThing.label>«Ось» NL-706 (отбытие)</MYDE_AF_Skyfalller_FWCraft_AerocraftCarrier_CrossMapThing.label>
+</LanguageData>

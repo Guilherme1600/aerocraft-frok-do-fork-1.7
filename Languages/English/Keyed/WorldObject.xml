@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_AerocraftArrived>Arrived {0_label}</AerocraftForkwork_AerocraftArrived>
+  <AerocraftForkwork_CommandAttackSettlement>Aerocraft·Attack</AerocraftForkwork_CommandAttackSettlement>
+  <AerocraftForkwork_Trade_Leave_Label>Leave the Aerocraft</AerocraftForkwork_Trade_Leave_Label>
+  <AerocraftForkwork_Trade_Leave_Desc>The 'Content' inside the Aerocraft will temporarily leave the Aerocraft and generate a Caravan, allowing for trade and non combat missions</AerocraftForkwork_Trade_Leave_Desc>
+  <AerocraftForkwork_Trade_GetOn_Label>Boarded the Aerocraft</AerocraftForkwork_Trade_GetOn_Label>
+  <AerocraftForkwork_Trade_GetOn_Desc>Carven boarded the Aerocraft</AerocraftForkwork_Trade_GetOn_Desc>
+  <AerocraftForkwork_TradeError>Error: No colonizers inside the Aerocraft's 'Content'</AerocraftForkwork_TradeError>
+  <AerocraftForkwork_Refuel_Label>Refuel</AerocraftForkwork_Refuel_Label>
+  <AerocraftForkwork_Refuel_Desc>Retrieve fuel that meets the requirements from the 'Content' into the Aerocraft to fill the Aerocraft with fuel</AerocraftForkwork_Refuel_Desc>
+  <AerocraftForkwork_Refuel_Message_A>Unable to fill: The fuel in the Aerocraft is already full</AerocraftForkwork_Refuel_Message_A>
+  <AerocraftForkwork_Refuel_Message_B>Error: Could not find suitable fuel to fill in the 'Content'</AerocraftForkwork_Refuel_Message_B>
+  <AerocraftForkwork_TradeError_CannotCarry>Unable to load</AerocraftForkwork_TradeError_CannotCarry>
+</LanguageData>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--总父类-->
+  <AerocraftForkwork_ShowRadiusofRange_Label>Display Range</AerocraftForkwork_ShowRadiusofRange_Label>
+  <AerocraftForkwork_ShowRadiusofRange_Description>Display Range</AerocraftForkwork_ShowRadiusofRange_Description>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>Select All</AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>Select all aerocraft of the same type from the same faction</AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>
+  <AerocraftForkwork_CurrentWeaponName>Current weapon</AerocraftForkwork_CurrentWeaponName>
+  <!--机体-->
+  <AerocraftForkwork_ExtraWeaponName>Weapon</AerocraftForkwork_ExtraWeaponName>
+  <AerocraftForkwork_GoBack_Label>Go Back</AerocraftForkwork_GoBack_Label>
+  <AerocraftForkwork_GoBack_Desc>Go Back to the position during take off</AerocraftForkwork_GoBack_Desc>
+  <AerocraftForkwork_NeedFuel>Need fuel</AerocraftForkwork_NeedFuel>
+  <AerocraftForkwork_NeedEnergy>Need electricity</AerocraftForkwork_NeedEnergy>
+  <AerocraftForkwork_SetAngle_Label>Set the angle to {0}</AerocraftForkwork_SetAngle_Label>
+  <AerocraftForkwork_SetAngle_Desc>Adjusting and setting the aerocraft angle</AerocraftForkwork_SetAngle_Desc>
+  <!--作为武器-->
+  <AerocraftForkwork_AsWeapon_IfBreakDown>Break Down</AerocraftForkwork_AsWeapon_IfBreakDown>
+  <AerocraftForkwork_SelectBaseThing_Label>Select aerocraft</AerocraftForkwork_SelectBaseThing_Label>
+  <AerocraftForkwork_SelectBaseThing_Desc>Select aerocraft</AerocraftForkwork_SelectBaseThing_Desc>
+</LanguageData>

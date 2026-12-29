@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_ShowRadiusofRange_Label>Показать дальность</AerocraftForkwork_ShowRadiusofRange_Label>
+  <AerocraftForkwork_ShowRadiusofRange_Description>Показать дальность вооружения на карте.</AerocraftForkwork_ShowRadiusofRange_Description>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>Выбрать все</AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>Выбрать все аппараты того же типа и той же фракции.</AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>
+  <AerocraftForkwork_CurrentWeaponName>Установленное оружие</AerocraftForkwork_CurrentWeaponName>
+  <AerocraftForkwork_ExtraWeaponName>Оружие</AerocraftForkwork_ExtraWeaponName>
+  <AerocraftForkwork_GoBack_Label>Вернуться</AerocraftForkwork_GoBack_Label>
+  <AerocraftForkwork_GoBack_Desc>Вернуться к месту взлёта.</AerocraftForkwork_GoBack_Desc>
+  <AerocraftForkwork_NeedFuel>Требуется топливо</AerocraftForkwork_NeedFuel>
+  <AerocraftForkwork_NeedEnergy>Требуется энергия</AerocraftForkwork_NeedEnergy>
+  <AerocraftForkwork_SetAngle_Label>Установить угол {0}°</AerocraftForkwork_SetAngle_Label>
+  <AerocraftForkwork_SetAngle_Desc>Изменить угол поворота аппарата</AerocraftForkwork_SetAngle_Desc>
+  <AerocraftForkwork_AsWeapon_IfBreakDown>Неисправно</AerocraftForkwork_AsWeapon_IfBreakDown>
+  <AerocraftForkwork_SelectBaseThing_Label>Выбрать аппарат</AerocraftForkwork_SelectBaseThing_Label>
+  <AerocraftForkwork_SelectBaseThing_Desc>Выбрать аппарат, на котором установлено это оружие.</AerocraftForkwork_SelectBaseThing_Desc>
+</LanguageData>

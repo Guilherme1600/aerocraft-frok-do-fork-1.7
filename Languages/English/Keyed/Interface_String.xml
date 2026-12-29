@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- {0} is the label and {1} is its value. -->
+  <AerocraftForkwork_LabelValue>{0}: {1}</AerocraftForkwork_LabelValue>
+  <!-- {0} is the current amount and {1} is the maximum. -->
+  <AerocraftForkwork_CurrentAndMax>{0} / {1}</AerocraftForkwork_CurrentAndMax>
+  <AerocraftForkwork_CurrentAndMaxCompact>{0}/{1}</AerocraftForkwork_CurrentAndMaxCompact>
+  <AerocraftForkwork_DebugMeasure_Label>Measure range and angle</AerocraftForkwork_DebugMeasure_Label>
+  <AerocraftForkwork_DebugMeasure_Desc>Select a target to log its range and angle from the aircraft.</AerocraftForkwork_DebugMeasure_Desc>
+  <AerocraftForkwork_DebugMeasure_Range>Range: {0}</AerocraftForkwork_DebugMeasure_Range>
+  <AerocraftForkwork_DebugMeasure_Angle>Angle: {0}</AerocraftForkwork_DebugMeasure_Angle>
+  <!-- Displayed before the ammo label in Combat Extended dev mode. -->
+  <AerocraftForkwork_DebugAmmoPrefix>DEV:</AerocraftForkwork_DebugAmmoPrefix>
+</LanguageData>

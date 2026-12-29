@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Mod设置-->
+  <AerocraftForkwork_Setting_Label>Aerocraft Forkwork</AerocraftForkwork_Setting_Label>
+  <AerocraftForkwork_Setting_Initialization>初始化</AerocraftForkwork_Setting_Initialization>
+  <AerocraftForkwork_Setting_True>開</AerocraftForkwork_Setting_True>
+  <AerocraftForkwork_Setting_False>關</AerocraftForkwork_Setting_False>
+  <AerocraftForkwork_Setting_If_CheckMapBoundary>檢測地圖邊界</AerocraftForkwork_Setting_If_CheckMapBoundary>
+  <AerocraftForkwork_Setting_If_DrawShadow>渲染陰影</AerocraftForkwork_Setting_If_DrawShadow>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>光照最短時陰影偏移距離</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>光照最長時陰影偏移距離</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>
+  <AerocraftForkwork_Setting_Draw_Shadow_Angle>陰影偏移角度</AerocraftForkwork_Setting_Draw_Shadow_Angle>
+  <AerocraftForkwork_Setting_If_CanFireOnlyFlying>是否僅在飛行時開火</AerocraftForkwork_Setting_If_CanFireOnlyFlying>
+  <AerocraftForkwork_Setting_If_CanControlNonPlayer>（測試用）可控制任意飛行器</AerocraftForkwork_Setting_If_CanControlNonPlayer>
+</LanguageData>

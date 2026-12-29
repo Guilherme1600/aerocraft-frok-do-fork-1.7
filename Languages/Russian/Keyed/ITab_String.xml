@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_ITab>Сведения</AerocraftForkwork_ITab>
+  <AerocraftForkwork_ITab_InnerPawn>Люди на борту</AerocraftForkwork_ITab_InnerPawn>
+  <AerocraftForkwork_ITab_CurrentWeapon>Установленное оружие</AerocraftForkwork_ITab_CurrentWeapon>
+  <AerocraftForkwork_ITab_InnerWeapon>Оружие на борту</AerocraftForkwork_ITab_InnerWeapon>
+  <AerocraftForkwork_ITab_ExtraWeapon>Дополнительное оружие</AerocraftForkwork_ITab_ExtraWeapon>
+  <AerocraftForkwork_ITab_ExtraWeapon_Select>Выбрать это оружие</AerocraftForkwork_ITab_ExtraWeapon_Select>
+  <AerocraftForkwork_ITab_CurrentShell>Заряженный снаряд</AerocraftForkwork_ITab_CurrentShell>
+  <AerocraftForkwork_ITab_InnerShell>Снаряды на борту</AerocraftForkwork_ITab_InnerShell>
+  <AerocraftForkwork_ITab_Pawn_Drop>Высадить</AerocraftForkwork_ITab_Pawn_Drop>
+  <AerocraftForkwork_ITab_Drop>Выгрузить</AerocraftForkwork_ITab_Drop>
+  <AerocraftForkwork_ITab_Replace>Установить</AerocraftForkwork_ITab_Replace>
+  <AerocraftForkwork_ITab_ReplaceToOrigin>Вернуть штатное оружие</AerocraftForkwork_ITab_ReplaceToOrigin>
+  <AerocraftForkwork_ITab_Shell_Drop>Выгрузить</AerocraftForkwork_ITab_Shell_Drop>
+  <AerocraftForkwork_ITab_Shell_Replace>Зарядить этот снаряд</AerocraftForkwork_ITab_Shell_Replace>
+</LanguageData>

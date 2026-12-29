@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--=====武器替换-->
+  <AerocraftForkwork_ReplaceCurrentWeapon_Replace>替換</AerocraftForkwork_ReplaceCurrentWeapon_Replace>
+  <AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>當前武器</AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Label>替換武器·目標</AerocraftForkwork_SelectPawnAndLetItReplace_Label>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Desc>選擇一個同派系的攜帶武器的生物，另他將自己的武器替換到飛行器上</AerocraftForkwork_SelectPawnAndLetItReplace_Desc>
+  <!--=====炮弹装载-->
+  <AerocraftForkwork_LoadShell_For>為</AerocraftForkwork_LoadShell_For>
+  <AerocraftForkwork_LoadShell>裝載炮彈</AerocraftForkwork_LoadShell>
+  <AerocraftForkwork_NeedShell>需要任意類型的炮彈    （右鍵點擊飛行器進行裝載炮彈）</AerocraftForkwork_NeedShell>
+  <AerocraftForkwork_NoFlying>不在飛行狀態</AerocraftForkwork_NoFlying>
+  <AerocraftForkwork_ShellEmpty>空</AerocraftForkwork_ShellEmpty>
+  <!--=====载人-->
+  <AerocraftForkwork_InnerPawnNum>內部人員數量</AerocraftForkwork_InnerPawnNum>
+  <AerocraftForkwork_MaxInnerPawn>內部人員已滿</AerocraftForkwork_MaxInnerPawn>
+  <AerocraftForkwork_EnterAerocraft>進入</AerocraftForkwork_EnterAerocraft>
+  <AerocraftForkwork_CannotEnter>無法進入</AerocraftForkwork_CannotEnter>
+  <AerocraftForkwork_AerocraftIsNotStatic>並非靜止</AerocraftForkwork_AerocraftIsNotStatic>
+  <AerocraftForkwork_NeedPawnToControl>需要有殖民者控制</AerocraftForkwork_NeedPawnToControl>
+  <AerocraftForkwork_NeedPawnToControl_PawnNum>所需數量</AerocraftForkwork_NeedPawnToControl_PawnNum>
+  <!--=====跨地图-->
+  <AerocraftForkwork_ChoseWorldTargetError>Aerocraft Forkwork：必須選擇有效的目標</AerocraftForkwork_ChoseWorldTargetError>
+  <AerocraftForkwork_OutOfRange>超出範圍</AerocraftForkwork_OutOfRange>
+  <AerocraftForkwork_TargetNotValid>沒有目標</AerocraftForkwork_TargetNotValid>
+  <AerocraftForkwork_NoBack>無法返回</AerocraftForkwork_NoBack>
+  <AerocraftForkwork_FuelSurplus>燃料剩餘</AerocraftForkwork_FuelSurplus>
+  <!--=====安装武器-->
+  <AerocraftForkwork_AddWeapon>安裝武器</AerocraftForkwork_AddWeapon>
+  <AerocraftForkwork_NoAerocraftInPosition>當前位置不存在任何飛行器</AerocraftForkwork_NoAerocraftInPosition>
+</LanguageData>

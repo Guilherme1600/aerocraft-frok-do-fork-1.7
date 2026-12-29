@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Mod设置-->
+  <AerocraftForkwork_Setting_Label>Aerocraft Forkwork</AerocraftForkwork_Setting_Label>
+  <AerocraftForkwork_Setting_Initialization>初始化</AerocraftForkwork_Setting_Initialization>
+  <AerocraftForkwork_Setting_True>开</AerocraftForkwork_Setting_True>
+  <AerocraftForkwork_Setting_False>关</AerocraftForkwork_Setting_False>
+  <AerocraftForkwork_Setting_If_CheckMapBoundary>检测地图边界</AerocraftForkwork_Setting_If_CheckMapBoundary>
+  <AerocraftForkwork_Setting_If_DrawShadow>渲染阴影</AerocraftForkwork_Setting_If_DrawShadow>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>光照最短时阴影偏移距离</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>光照最长时阴影偏移距离</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>
+  <AerocraftForkwork_Setting_Draw_Shadow_Angle>阴影偏移角度</AerocraftForkwork_Setting_Draw_Shadow_Angle>
+  <AerocraftForkwork_Setting_If_CanFireOnlyFlying>是否仅在飞行时开火</AerocraftForkwork_Setting_If_CanFireOnlyFlying>
+  <AerocraftForkwork_Setting_If_FixedWingNoLimitToFly>减少固定翼飞行器飞行限制</AerocraftForkwork_Setting_If_FixedWingNoLimitToFly>
+  <AerocraftForkwork_Setting_If_FixedWingNoLimitToFly_Desc>包括：1.起飞降落无限制
+2.起飞降落过程中
+
+如果想不受限制地让固定翼飞行器起飞，或者遇到起飞后无法控制飞行器的Bug时，可以选择开启这个功能</AerocraftForkwork_Setting_If_FixedWingNoLimitToFly_Desc>
+  <AerocraftForkwork_Setting_If_CanControlNonPlayer>（测试用）可控制任意飞行器</AerocraftForkwork_Setting_If_CanControlNonPlayer>
+</LanguageData>

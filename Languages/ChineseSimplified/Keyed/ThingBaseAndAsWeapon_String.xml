@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--总父类-->
+  <AerocraftForkwork_ShowRadiusofRange_Label>显示攻击范围</AerocraftForkwork_ShowRadiusofRange_Label>
+  <AerocraftForkwork_ShowRadiusofRange_Description>显示攻击范围</AerocraftForkwork_ShowRadiusofRange_Description>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>一键选取</AerocraftForkwork_ShowRadiusofRange_SelectAll_Label>
+  <AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>一键选取同派系的相同类型的飞行器</AerocraftForkwork_ShowRadiusofRange_SelectAll_Desc>
+  <AerocraftForkwork_CurrentWeaponName>当前武器</AerocraftForkwork_CurrentWeaponName>
+  <!--机体-->
+  <AerocraftForkwork_ExtraWeaponName>武器</AerocraftForkwork_ExtraWeaponName>
+  <AerocraftForkwork_GoBack_Label>返回</AerocraftForkwork_GoBack_Label>
+  <AerocraftForkwork_GoBack_Desc>返回到升空时的位置</AerocraftForkwork_GoBack_Desc>
+  <AerocraftForkwork_NeedFuel>需要燃料</AerocraftForkwork_NeedFuel>
+  <AerocraftForkwork_NeedEnergy>需要电力</AerocraftForkwork_NeedEnergy>
+  <AerocraftForkwork_SetAngle_Label>设置角度至{0}</AerocraftForkwork_SetAngle_Label>
+  <AerocraftForkwork_SetAngle_Desc>调整设置飞行器角度</AerocraftForkwork_SetAngle_Desc>
+  <!--作为武器-->
+  <AerocraftForkwork_AsWeapon_IfBreakDown>是否损坏</AerocraftForkwork_AsWeapon_IfBreakDown>
+  <AerocraftForkwork_SelectBaseThing_Label>选择机体</AerocraftForkwork_SelectBaseThing_Label>
+  <AerocraftForkwork_SelectBaseThing_Desc>选择机体</AerocraftForkwork_SelectBaseThing_Desc>
+</LanguageData>

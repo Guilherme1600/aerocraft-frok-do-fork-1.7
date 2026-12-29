@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Aerocraft Forkwork</name>
+  <author>RIMHUB</author>
+  <packageId>rimhub.AerocraftForkwork</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>CETeam.CombatExtended</li>
+    <li>IssacZhuang.MuzzleFlash</li>
+  </loadAfter>
+  <description>Aerocraft Forkwork is a fork of Aerocraft Framework for RimWorld.
+
+This Mod provides an aerocraft and its framework that primarily performs flight operations within a map (the majority of its functions can be achieved through Comp in Xml)
+
+1.Characteristic:
+1. Move, forcefully attack, and follow with the right mouse button (similar to how colonizers operate)
+2. Flying without regard for terrain
+3. Immune to melee attacks during flight, reduce explosion damage to 20%, and fire normally during flight (can be turned on or off in Mod settings)
+
+2.Mod content includes:
+1. Disposable self-explosive drone and its deployment backpack
+2. Small drone benchmarking mini-turret
+3. Medium sized Aerocraft with multiple weapons and capable of carrying pawns
+4. Medium sized Aerocraft capable of loading and throwing shells, capable of carrying pawns
+5. Auxiliary medium sized Aerocraft that provide shields, lighting, and fire extinguishing shells
+6. Deploy drones, large aerocraft with multiple weapons, and capable of carrying pawns
+
+3.CE: Compatible
+
+4. Aerocraft Forkwork fixes all four known bugs listed in the original Aerocraft Framework description
+1. Aircraft stop ticking when they self-destruct.
+2. Weapon installers are consumed after the construction frame has finished spawning them.
+3. Canceling a load clears boarded passengers' loading duties so they can be assigned again. Cross-map departures clear pending loading orders on the origin map.
+4. Aircraft and their mounted weapons stay inside the map even when forced turnbacks are disabled.
+
+Supported languages
+Russian, English, Simplified Chinese, and Traditional Chinese.
+
+Credits
+DLL and XML: Kongyao
+Textures: mo (Xiaomianbao)
+Combat Extended compatibility: 3HST Co., Ltd.
+Writing: Ancot and Lingneng Guantou</description>
+</ModMetaData>

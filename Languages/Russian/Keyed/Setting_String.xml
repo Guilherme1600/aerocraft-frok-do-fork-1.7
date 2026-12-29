@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AerocraftForkwork_Setting_Label>Aerocraft Forkwork</AerocraftForkwork_Setting_Label>
+  <AerocraftForkwork_Setting_Initialization>Сбросить настройки</AerocraftForkwork_Setting_Initialization>
+  <AerocraftForkwork_Setting_True>Вкл.</AerocraftForkwork_Setting_True>
+  <AerocraftForkwork_Setting_False>Выкл.</AerocraftForkwork_Setting_False>
+  <AerocraftForkwork_Setting_If_CheckMapBoundary>Принудительный разворот у края карты</AerocraftForkwork_Setting_If_CheckMapBoundary>
+  <AerocraftForkwork_Setting_If_DrawShadow>Отображать тени</AerocraftForkwork_Setting_If_DrawShadow>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>Минимальное смещение тени</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>Смещение тени при максимальном освещении</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>
+  <AerocraftForkwork_Setting_Draw_Shadow_Angle>Угол смещения тени</AerocraftForkwork_Setting_Draw_Shadow_Angle>
+  <AerocraftForkwork_Setting_If_CanFireOnlyFlying>Стрельба только в полёте</AerocraftForkwork_Setting_If_CanFireOnlyFlying>
+  <AerocraftForkwork_Setting_If_CanControlNonPlayer>Управление аппаратами любой фракции (отладка)</AerocraftForkwork_Setting_If_CanControlNonPlayer>
+</LanguageData>

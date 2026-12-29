@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Mod设置-->
+  <AerocraftForkwork_ITab>信息</AerocraftForkwork_ITab>
+  <AerocraftForkwork_ITab_InnerPawn>内部人员</AerocraftForkwork_ITab_InnerPawn>
+  <AerocraftForkwork_ITab_CurrentWeapon>当前武器</AerocraftForkwork_ITab_CurrentWeapon>
+  <AerocraftForkwork_ITab_InnerWeapon>内部武器</AerocraftForkwork_ITab_InnerWeapon>
+  <AerocraftForkwork_ITab_ExtraWeapon>额外武器</AerocraftForkwork_ITab_ExtraWeapon>
+  <AerocraftForkwork_ITab_ExtraWeapon_Select>选择此额外武器</AerocraftForkwork_ITab_ExtraWeapon_Select>
+  <AerocraftForkwork_ITab_CurrentShell>当前炮弹</AerocraftForkwork_ITab_CurrentShell>
+  <AerocraftForkwork_ITab_InnerShell>内部炮弹</AerocraftForkwork_ITab_InnerShell>
+  <AerocraftForkwork_ITab_Pawn_Drop>放下</AerocraftForkwork_ITab_Pawn_Drop>
+  <AerocraftForkwork_ITab_Drop>放下</AerocraftForkwork_ITab_Drop>
+  <AerocraftForkwork_ITab_Replace>替换</AerocraftForkwork_ITab_Replace>
+  <AerocraftForkwork_ITab_ReplaceToOrigin>替换为初始武器</AerocraftForkwork_ITab_ReplaceToOrigin>
+  <AerocraftForkwork_ITab_Shell_Drop>放下</AerocraftForkwork_ITab_Shell_Drop>
+  <AerocraftForkwork_ITab_Shell_Replace>替换当前炮弹</AerocraftForkwork_ITab_Shell_Replace>
+</LanguageData>

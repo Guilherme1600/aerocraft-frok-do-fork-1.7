@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Mod设置-->
+  <AerocraftForkwork_Setting_Label>Aerocraft Forkwork</AerocraftForkwork_Setting_Label>
+  <AerocraftForkwork_Setting_Initialization>Initialization</AerocraftForkwork_Setting_Initialization>
+  <AerocraftForkwork_Setting_True>On</AerocraftForkwork_Setting_True>
+  <AerocraftForkwork_Setting_False>Off</AerocraftForkwork_Setting_False>
+  <AerocraftForkwork_Setting_If_CheckMapBoundary>Detect map edge for forced turnbacks</AerocraftForkwork_Setting_If_CheckMapBoundary>
+  <AerocraftForkwork_Setting_If_DrawShadow>Draw shadow</AerocraftForkwork_Setting_If_DrawShadow>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>Shortest shadow offset distance under illumination</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Min>
+  <AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>Shadow offset distance at maximum illumination</AerocraftForkwork_Setting_Draw_Shadow_HeighRange_Max>
+  <AerocraftForkwork_Setting_Draw_Shadow_Angle>Shadow offset angle</AerocraftForkwork_Setting_Draw_Shadow_Angle>
+  <AerocraftForkwork_Setting_If_CanFireOnlyFlying>Only fire during flight</AerocraftForkwork_Setting_If_CanFireOnlyFlying>
+  <AerocraftForkwork_Setting_If_CanControlNonPlayer>(Debug) can control any aerocraft</AerocraftForkwork_Setting_If_CanControlNonPlayer>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MYDE_AF_Research_PrimaryAerocraft.label>Основы авиации</MYDE_AF_Research_PrimaryAerocraft.label>
+  <MYDE_AF_Research_PrimaryAerocraft.description>Освойте базовые технологии постройки летательных аппаратов.</MYDE_AF_Research_PrimaryAerocraft.description>
+
+  <MYDE_AF_Research_IntermediateAerocraft.label>Развитая авиация</MYDE_AF_Research_IntermediateAerocraft.label>
+  <MYDE_AF_Research_IntermediateAerocraft.description>Изучите технологии постройки более сложных летательных аппаратов.</MYDE_AF_Research_IntermediateAerocraft.description>
+
+  <MYDE_AF_Research_AdvancedAerocraf.label>Передовая авиация</MYDE_AF_Research_AdvancedAerocraf.label>
+  <MYDE_AF_Research_AdvancedAerocraf.description>Освойте передовые технологии постройки летательных аппаратов.</MYDE_AF_Research_AdvancedAerocraf.description>
+
+  <MYDE_AF_Research_ArchotechAerocraft.label>Архотековая авиация</MYDE_AF_Research_ArchotechAerocraft.label>
+  <MYDE_AF_Research_ArchotechAerocraft.description>Изучите применение архотехнологий в авиации.</MYDE_AF_Research_ArchotechAerocraft.description>
+</LanguageData>

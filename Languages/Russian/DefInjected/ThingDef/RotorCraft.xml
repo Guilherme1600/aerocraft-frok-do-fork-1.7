@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.label>«Мародёр» RF-01</MYDE_AF_RotorCraft_FourPropeller_Base.label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.description>«Мародёр» RF-01 — пилотируемый четырёхвинтовой аппарат вертикального взлёта и посадки. Распределённая тяга обеспечивает устойчивый полёт. Аппарат поддерживает сменное вооружение и оснащён штатным пулемётом и ракетной установкой. Подходит для боевых и спасательных операций, а также для перевозки грузов.</MYDE_AF_RotorCraft_FourPropeller_Base.description>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.CompRefuelable.outOfFuelMessage>Требуется топливо</MYDE_AF_RotorCraft_FourPropeller_Base.comps.CompRefuelable.outOfFuelMessage>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>Полёт по кругу: вкл.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>Полёт по кругу: выкл.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>Включить или выключить полёт по кругу после достижения цели.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>«Мародёр» RF-01 может взлетать и садиться вертикально на любой местности. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>Забрать на борт</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CarryPawn.Gizmos_CarryPawn_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>Забрать на борт поселенцев в зоне 5 × 5 клеток вокруг аппарата.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CarryPawn.Gizmos_CarryPawn_Description>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CanCrossMap.CrossMap_Label>Перелёт</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CanCrossMap.CrossMap_Label>
+  <MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CanCrossMap.CrossMap_Description>Выберите объект на карте мира. Для полёта туда и обратно понадобится запас топлива.</MYDE_AF_RotorCraft_FourPropeller_Base.comps.Comp_CanCrossMap.CrossMap_Description>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun.label>пулемёт</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun.label>
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun.description>пулемёт</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun.description>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon.label>пулемёт</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon.label>
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon.description>пулемёт</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon.description>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon_Projectile.label>пулемётная пуля</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_MachineGun_Weapon_Projectile.label>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket.label>ракетная установка</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket.label>
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket.description>ракетная установка</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket.description>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon.label>ракетная установка</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon.label>
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon.description>ракетная установка</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon.description>
+
+  <MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon_Projectile.label>ракета</MYDE_AF_RotorCraft_FourPropeller_ExtraWeapon_Rocket_Weapon_Projectile.label>
+
+  <MYDE_AF_Skyfalller_RotorCraft_FourPropeller_CrossMapThing.label>«Мародёр» RF-01 (отбытие)</MYDE_AF_Skyfalller_RotorCraft_FourPropeller_CrossMapThing.label>
+
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.label>«Дозор» RT-63</MYDE_AF_RotorCraft_TwinPropeller_Base.label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.description>«Дозор» RT-63 — манёвренный двухвинтовой беспилотник вертикального взлёта и посадки. Многофункциональные датчики позволяют вести наблюдение, разведку и захватывать цели. Сменное вооружение помогает приспособить аппарат к боевым и гражданским задачам.</MYDE_AF_RotorCraft_TwinPropeller_Base.description>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>Полёт по кругу: вкл.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>Полёт по кругу: выкл.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>Включить или выключить полёт по кругу после достижения цели.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>«Дозор» RT-63 может взлетать и садиться вертикально на любой местности. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_On_Label>Поиск целей: вкл.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_On_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Off_Label>Поиск целей: выкл.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Description>Аппарат проверяет карту на наличие целей каждые 30 секунд. Если в радиусе атаки никого нет, он направится к ближайшему противнику.</MYDE_AF_RotorCraft_TwinPropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Description>
+
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.label>«Самоотдача» RC-X</MYDE_AF_RotorCraft_SinglePropeller_Base.label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.description>«Самоотдача» RC-X — одноразовый одновинтовой дрон, который быстро добирается до цели и взрывается, повреждая вражеские сооружения и технику. Предназначен для спецопераций и задач в условиях повышенного риска.</MYDE_AF_RotorCraft_SinglePropeller_Base.description>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>Полёт по кругу: вкл.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>Полёт по кругу: выкл.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>Включить или выключить полёт по кругу после достижения цели.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>«Самоотдача» RC-X может взлетать и садиться вертикально на любой местности. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ForceDoExplosion_Label>Самоуничтожение</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ForceDoExplosion_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ForceDoExplosion_Description>Аппарат полетит к указанной точке и взорвётся. Щёлкните правой кнопкой мыши, чтобы отменить команду.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ForceDoExplosion_Description>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ShowCountDownToExplosion_Label>До взрыва</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_DoExplosion_BySomeWays.ShowCountDownToExplosion_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_On_Label>Поиск целей: вкл.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_On_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Off_Label>Поиск целей: выкл.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Description>Аппарат проверяет карту на наличие целей каждые 30 секунд. Если в радиусе атаки никого нет, он направится к ближайшему противнику.</MYDE_AF_RotorCraft_SinglePropeller_Base.comps.Comp_AutoFindTarget.FindTarget_Icon_Description>
+
+  <MYDE_AF_Apparel_SinglePropellerPack.label>ранец для запуска дронов</MYDE_AF_Apparel_SinglePropellerPack.label>
+  <MYDE_AF_Apparel_SinglePropellerPack.description>Ранец для запуска дронов «Самоотдача» RC-X.</MYDE_AF_Apparel_SinglePropellerPack.description>
+  <MYDE_AF_Apparel_SinglePropellerPack.comps.CompApparelReloadable.chargeNoun>материалы</MYDE_AF_Apparel_SinglePropellerPack.comps.CompApparelReloadable.chargeNoun>
+  <MYDE_AF_Apparel_SinglePropellerPack.verbs.0.label>Выпустить дрон (50 ед.)</MYDE_AF_Apparel_SinglePropellerPack.verbs.0.label>
+
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.label>«Щит» RA-S</MYDE_AF_RotorCraft_AssistiveCraft_Base.label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.description>«Щит» RA-S — вспомогательный аппарат с защитным полем, прожектором и средствами пожаротушения. Поле защищает людей и сооружения, а прожектор обеспечивает видимость в сложных условиях. Аппарат поддерживает сменное вооружение и подходит для боевой поддержки, тушения пожаров и освещения рабочих площадок.</MYDE_AF_RotorCraft_AssistiveCraft_Base.description>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.CompRefuelable.outOfFuelMessage>Требуется топливо</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.CompRefuelable.outOfFuelMessage>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>Полёт по кругу: вкл.</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_On_Label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>Полёт по кругу: выкл.</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>Включить или выключить полёт по кругу после достижения цели.</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.Hover_Icon_Description>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>Взлететь</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_On_Label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>Приземлиться</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Off_Label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>«Щит» RA-S может взлетать и садиться вертикально на любой местности. Огонь ведётся только в полёте. После взлёта щёлкните правой кнопкой мыши по земле для перемещения, по объекту другой фракции для принудительной атаки или по объекту своей фракции для следования за ним.</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_ShootSomethingManual.ShootSomething_Label>Огнегасящая пена</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_ShootSomethingManual.ShootSomething_Label>
+  <MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_ShootSomethingManual.ShootSomething_Description>Выстрелить снарядом с огнегасящей пеной.</MYDE_AF_RotorCraft_AssistiveCraft_Base.comps.Comp_ShootSomethingManual.ShootSomething_Description>
+
+  <MYDE_AF_RotorCraft_AssistiveCraft_Light.label>прожектор</MYDE_AF_RotorCraft_AssistiveCraft_Light.label>
+</LanguageData>

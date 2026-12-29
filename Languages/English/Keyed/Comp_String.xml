@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--=====武器替换-->
+  <AerocraftForkwork_ReplaceCurrentWeapon_Replace>Replace</AerocraftForkwork_ReplaceCurrentWeapon_Replace>
+  <AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>Current weapon</AerocraftForkwork_ReplaceCurrentWeapon_CurrentWeapon>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Label>ReplaceWeapon·Select</AerocraftForkwork_SelectPawnAndLetItReplace_Label>
+  <AerocraftForkwork_SelectPawnAndLetItReplace_Desc>Choose a weapon carrying Pawn from the same faction and replace it with his own weapon on the aerocraft</AerocraftForkwork_SelectPawnAndLetItReplace_Desc>
+  <!--=====炮弹装载-->
+  <AerocraftForkwork_LoadShell_For>For</AerocraftForkwork_LoadShell_For>
+  <AerocraftForkwork_LoadShell>Load shell</AerocraftForkwork_LoadShell>
+  <AerocraftForkwork_NeedShell>Requires any type of shell     (Right click on the Aerocraft to load shells)</AerocraftForkwork_NeedShell>
+  <AerocraftForkwork_NoFlying>Not in flight</AerocraftForkwork_NoFlying>
+  <AerocraftForkwork_ShellEmpty>Empty</AerocraftForkwork_ShellEmpty>
+  <!--=====载人-->
+  <AerocraftForkwork_InnerPawnNum>Number of internal pawn</AerocraftForkwork_InnerPawnNum>
+  <AerocraftForkwork_MaxInnerPawn>Internal pawn are full</AerocraftForkwork_MaxInnerPawn>
+  <AerocraftForkwork_EnterAerocraft>Enter</AerocraftForkwork_EnterAerocraft>
+  <AerocraftForkwork_CannotEnter>Unable to enter</AerocraftForkwork_CannotEnter>
+  <AerocraftForkwork_AerocraftIsNotStatic>not stationary</AerocraftForkwork_AerocraftIsNotStatic>
+  <AerocraftForkwork_NeedPawnToControl>Need to have colonizer control</AerocraftForkwork_NeedPawnToControl>
+  <AerocraftForkwork_NeedPawnToControl_PawnNum>Required quantity</AerocraftForkwork_NeedPawnToControl_PawnNum>
+  <!--=====跨地图-->
+  <AerocraftForkwork_ChoseWorldTargetError>Aerocraft Forkwork: must select a valid target</AerocraftForkwork_ChoseWorldTargetError>
+  <AerocraftForkwork_OutOfRange>Out of range</AerocraftForkwork_OutOfRange>
+  <AerocraftForkwork_TargetNotValid>Target not valid</AerocraftForkwork_TargetNotValid>
+  <AerocraftForkwork_NoBack>Unable to return</AerocraftForkwork_NoBack>
+  <AerocraftForkwork_FuelSurplus>Fuel surplus</AerocraftForkwork_FuelSurplus>
+  <!--=====安装武器-->
+  <AerocraftForkwork_AddWeapon>Install weapon</AerocraftForkwork_AddWeapon>
+  <AerocraftForkwork_NoAerocraftInPosition>There is no aircraft present at the current position</AerocraftForkwork_NoAerocraftInPosition>
+</LanguageData>
